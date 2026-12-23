@@ -174,6 +174,7 @@ CRYPTO: dict[str, tuple[str, str, str]] = {
     "xlm": ("استلار", "crypto-stellar", "stellar"),
     "xtz": ("تزوس", "crypto-tezos", "tezos"),
     "xmr": ("مونرو", "crypto-monero", "monero"),
+    "xno": ("نانو", "crypto-nano", "nano"),
     "uni": ("یونی‌سواپ", "crypto-uniswap", "uniswap"),
     "etc": ("اتریوم کلاسیک", "crypto-ethereum-classic", "ethereum-classic"),
     "eos": ("ایاس", "crypto-eos", "eos"),
@@ -200,6 +201,7 @@ CRYPTO_ALIASES: dict[str, str] = {
     "بیت کوین کش": "bch", "bch": "bch",
     "استلار": "xlm", "xlm": "xlm", "stellar": "xlm",
     "تزوس": "xtz", "xtz": "xtz", "مونرو": "xmr", "xmr": "xmr", "monero": "xmr",
+    "نانو": "xno", "xno": "xno", "nano": "xno",
     "یونی سواپ": "uni", "uni": "uni", "uniswap": "uni",
     "فایل کوین": "fil", "fil": "fil", "یو اس دی سی": "usdc", "usdc": "usdc",
 }
